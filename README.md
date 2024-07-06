@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+    <strong>Name or Rebrand Ideas:</strong> Kakkoii
+</p>
+
+<p align="center">
     <strong>Available Platforms:</strong> Android
 </p>
 
