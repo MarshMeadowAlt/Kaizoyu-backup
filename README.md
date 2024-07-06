@@ -68,3 +68,7 @@ Or use Android Studio Canary, which you can get from [Jetbrains Toolbox](https:/
 ## Disclaimer
 
 All show information is retrieved from the public API Kitsu, and episode search is powered by the Nibl.co.uk API.
+
+## DMCA
+
+Kaizoyu does not host any content on its servers. All streams are provided by third-party servers.
