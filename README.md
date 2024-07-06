@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+    <strong>Available Platforms:</strong> Android
+</p>
+
+<p align="center">
     <a href="https://github.com/astarivi/KaizoDelivery/releases">
         <img src="https://img.shields.io/badge/download-363d80?logo=android&logoColor=white&style=for-the-badge" alt="Download badge">
     </a>
@@ -11,6 +15,9 @@
     </a>
     <a href="#">
         <img src="https://img.shields.io/badge/telegram-coming_soon-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram badge">
+    </a>
+    <a href="#">
+        <img src="https://img.shields.io/badge/website-coming_soon-00aaff?style=for-the-badge&logo=internet-explorer&logoColor=white" alt="Website badge">
     </a>
 </p>
 
