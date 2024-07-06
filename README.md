@@ -6,6 +6,12 @@
     <a href="https://github.com/astarivi/KaizoDelivery/releases">
         <img src="https://img.shields.io/badge/download-363d80?logo=android&logoColor=white&style=for-the-badge" alt="Download badge">
     </a>
+    <a href="#">
+        <img src="https://img.shields.io/badge/discord-coming_soon-7289da?style=for-the-badge&logo=discord&logoColor=white" alt="Discord badge">
+    </a>
+    <a href="#">
+        <img src="https://img.shields.io/badge/telegram-coming_soon-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram badge">
+    </a>
 </p>
 
 # Kaizoyu
