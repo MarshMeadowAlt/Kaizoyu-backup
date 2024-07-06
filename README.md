@@ -1,75 +1,70 @@
 <p align="center">
-    <img src="https://i.ibb.co/x6k8Bbf/small-cover.png"  alt="Kaizoyu cover image"/>
+    <img src="https://i.ibb.co/x6k8Bbf/small-cover.png" alt="Kaizoyu cover image"/>
 </p>
 
 <p align="center">
-    <a href="https://github.com/astarivi/KaizoDelivery/releases"><img src="https://img.shields.io/badge/download-363d80?logo=android&logoColor=white&style=for-the-badge" alt="Download badge"></a>
+    <a href="https://github.com/astarivi/KaizoDelivery/releases">
+        <img src="https://img.shields.io/badge/download-363d80?logo=android&logoColor=white&style=for-the-badge" alt="Download badge">
+    </a>
 </p>
 
-Kaizoyu is an Android exclusive anime streaming platform¹. Watch anime for free
-without any torrents, web-scraping, or highly compressed online video files.
+# Kaizoyu
 
-[Want to jump right in?, download here](https://github.com/astarivi/Kaizoyu/releases)
+Kaizoyu is an Android-exclusive anime streaming platform. Watch anime for free without any torrents, web-scraping, or highly compressed online video files.
 
-# Features
+[Want to jump right in? Download here.](https://github.com/astarivi/Kaizoyu/releases)
 
-- Simple interface, with high, and low contrast themes included
+## Features
+
+- Simple interface with both high and low contrast themes
 - Stream anime freely with the included XDCC player
 - Multiple video qualities available
 - Weekly schedule for new anime episode launches
-- Add your favorite shows to multiple lists, and find them later easily
-- No torrents, no web-scraping, no file sharing, only direct downloads
-- Secure; encrypted where possible
+- Add your favorite shows to multiple lists and find them easily later
+- No torrents, no web-scraping, no file sharing; only direct downloads
+- Secure, with encryption where possible
 - In-app updater
 
-# Preview
+## Preview
 
-<p align="justify">
+<p align="center">
     <img src="https://i.ibb.co/9sBQpWM/1.png" width="24%" />
     <img src="https://i.ibb.co/P9fg1hn/2.png" width="24%" />
     <img src="https://i.ibb.co/0s7Xc5q/3.png" width="24%" />
     <img src="https://i.ibb.co/Dgm0mNP/4.png" width="24%" />
 </p>
 
-# Development
+## Development
 
-Kaizoyu is mostly coded in Java, but Kotlin code is welcome.
-The project is fully compatible with latest Canary build of Android Studio, and importing
-it there is the fastest way to get it working.
+Kaizoyu is mostly coded in Java, but Kotlin contributions are welcome. The project is fully compatible with the latest Canary build of Android Studio, and importing it there is the fastest way to get it working.
 
-The [stable branch](https://github.com/astarivi/Kaizoyu/tree/stable) contains the latest
-stable release source code, and the [main branch](https://github.com/astarivi/Kaizoyu/tree/main) contains
-current development sources. You may target either one for PRs, but prefer stable for changes unrelated
-to current development (which aren't likely to cause conflicts), or drastic changes (which will
-cause conflicts).
+The [stable branch](https://github.com/astarivi/Kaizoyu/tree/stable) contains the latest stable release source code, while the [main branch](https://github.com/astarivi/Kaizoyu/tree/main) contains current development sources. You may target either one for PRs, but prefer stable for changes unrelated to current development (which aren't likely to cause conflicts) or drastic changes (which will cause conflicts).
 
-Nonetheless, if you want to go the cool way:
+### Getting Started
 
-- Fetch latest stable source (or target main):
+1. Fetch the latest stable source (or target main):
 
-```bash
-git clone -b stable https://github.com/astarivi/Kaizoyu.git
-cd Kaizoyu
-```
+    ```bash
+    git clone -b stable https://github.com/astarivi/Kaizoyu.git
+    cd Kaizoyu
+    ```
 
-- Download the Android SDK and make sure it's accessible.
-  Check `app/build.gradle` `targetSdkVersion` value for the SDK level, and download that. Also,
-  make sure Java >17 is available.
+2. Download the Android SDK and ensure it's accessible. Check the `targetSdkVersion` value in `app/build.gradle` for the SDK level, and download that. Also, ensure Java >17 is available.
 
-- Assemble debug APK:
+3. Assemble the debug APK:
 
-```bash
-gradlew assembleMainlineDebug
-```
+    ```bash
+    gradlew assembleMainlineDebug
+    ```
 
-- Connect your phone, enable USB debugging, allow ADB from host PC, install it:
+4. Connect your phone, enable USB debugging, allow ADB from the host PC, and install the app:
 
-```bash
-adb install app/build/outputs/apk/debug/app-universal-debug.apk
-```
+    ```bash
+    adb install app/build/outputs/apk/debug/app-universal-debug.apk
+    ```
 
-Or just use Android Studio Canary, get latest from [Jetbrains Toolbox](https://www.jetbrains.com/toolbox-app/)
+Or use Android Studio Canary, which you can get from [Jetbrains Toolbox](https://www.jetbrains.com/toolbox-app/).
 
-# Disclaimer
+## Disclaimer
 
-- All shows information is retrieved from public API Kitsu, and episode search is powered by the Nibl.co.uk API.
+All show information is retrieved from the public API Kitsu, and episode search is powered by the Nibl.co.uk API.
