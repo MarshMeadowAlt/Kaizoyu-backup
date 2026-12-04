@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Kaizoyu](https://github.com/MarshMeadow/Kaizoyu)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 <p align="center">
     <img src="https://i.ibb.co/x6k8Bbf/small-cover.png" alt="Kaizoyu cover image"/>
 </p>
