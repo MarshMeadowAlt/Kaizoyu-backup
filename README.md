@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Kaizoyu](https://github.com/MarshMeadow/Kaizoyu) — fork of [astarivi/Kaizoyu](https://github.com/astarivi/Kaizoyu)** — mirrored copy for archival; development happens on the upstream repo.
+
+---
+
 > **Backup/clone of [MarshMeadow/Kaizoyu](https://github.com/MarshMeadow/Kaizoyu)** — mirrored copy for archival; development happens on the original repo.
 
 ---
